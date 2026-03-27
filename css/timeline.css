@@ -1,0 +1,218 @@
+/* ==========================================================================
+   Experience & Education Timeline Styles
+   ========================================================================== */
+
+.experience-section, .education-section {
+    padding: 60px 20px;
+    background-color: transparent;
+    position: relative;
+}
+
+.timeline {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* Vertical Line */
+.timeline::after {
+    content: '';
+    position: absolute;
+    width: 4px;
+    background-color: var(--primary-accent, #6366f1);
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    margin-left: -2px;
+    border-radius: 2px;
+    z-index: -22;    
+}
+
+/* Container around content */
+.timeline-container {
+    padding: 10px 40px;
+    position: relative;
+    background-color: inherit;
+    width: 50%;
+}
+
+/* Left side */
+.timeline-container.left {
+    left: -20px;
+}
+
+/* Right side */
+.timeline-container.right {
+    left: calc(50% + 20px);
+}
+
+/* Circles on timeline */
+.timeline-container::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    right: -30px;
+    background-color: var(--surface-color, #1e1e2f);
+    border: 4px solid var(--primary-accent, #6366f1);
+    top: 15px;
+    border-radius: 50%;
+    z-index: 1;
+    transition: all 0.3s ease;
+}
+
+.timeline-container.right::after {
+    left: -30px;
+}
+
+.timeline-container:hover::after {
+    background-color: var(--primary-accent, #6366f1);
+    box-shadow: 0 0 15px var(--primary-accent, #6366f1);
+    transform: scale(1.2);
+}
+
+/* Actual content card */
+.timeline-content {
+    padding: 25px 30px;
+    background-color: var(--surface-color, #ffffff);
+    position: relative;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+[data-theme="dark"] .timeline-content {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+}
+
+.timeline-content:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(99, 102, 241, 0.2);
+    border-color: rgba(99, 102, 241, 0.3);
+}
+
+.timeline-content h3 {
+    margin-top: 0;
+    color: #6508cf;
+    font-size: 1.4rem;
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.timeline-content h3 i {
+    color: var(--primary-accent, #6366f1);
+}
+
+.timeline-content h4 {
+    color: var(--primary-accent, #6366f1);
+    margin: 5px 0 10px;
+    font-size: 1.1rem;
+}
+
+.timeline-date {
+    display: inline-block;
+    padding: 5px 15px;
+    background: rgba(99, 102, 241, 0.1);
+    color: var(--primary-accent, #6366f1);
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.timeline-location {
+    font-size: 0.9rem;
+    color: var(--text-muted, #777);
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.timeline-content p {
+    color: var(--text-color, #555);
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* Skills Tags */
+.timeline-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.timeline-skills span {
+    background: rgba(14, 165, 233, 0.1);
+    color: var(--secondary-accent, #0ea5e9);
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    cursor: default;
+}
+
+.timeline-skills span:hover {
+    background: var(--secondary-accent, #0ea5e9);
+    color: #fff;
+    transform: scale(1.05) translateY(-2px);
+    box-shadow: 0 5px 15px rgba(14, 165, 233, 0.3);
+}
+
+/* Education Specifics */
+.edu-logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    object-fit: contain;
+    background: #fff;
+    padding: 2px;
+}
+
+.edu-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.edu-header h3 {
+    margin-bottom: 0;
+}
+
+/* Media Queries */
+@media screen and (max-width: 768px) {
+    .timeline-content {
+        padding: 10px;
+    }
+    .timeline::after {
+        left: 31px;
+        z-index: -22;
+    }
+    
+    .timeline-container {
+        width: 100%;
+        padding-left: 70px;
+        padding-right: 25px;
+    }
+    
+    .timeline-container.left {
+        left: -5px;
+    }
+
+    .timeline-container.right {
+        left: -5px;
+    }
+    
+    .timeline-container.left::after, 
+    .timeline-container.right::after {
+        left: 23px;
+    }
+}

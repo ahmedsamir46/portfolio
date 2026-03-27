@@ -87,11 +87,15 @@ function renderProjects(projects, container, category) {
   if (window.animateDynamicContent) {
     window.animateDynamicContent('.project-card');
   }
+  // Initialize WOW on dynamic content
+  if (window.wow) {
+    window.wow.sync();
+  }
 }
 
 function createProjectCard(project, container, index) {
   const card = document.createElement('div');
-  card.className = 'project-card';
+  card.className = 'project-card wow animate__fadeInUp';
   card.dataset.category = project.category;
   card.style.animationDelay = `${index * 0.1}s`;
 
@@ -116,10 +120,10 @@ function createProjectCard(project, container, index) {
         <img class="project-img" src="${project.image}" alt="${project.title}" loading="lazy">
       </div>
       <div class="project-content">
-        <h3 class="project-title">${project.title}</h3>
-        <p class="project-description">${project.description}</p>
-        <div class="tech-stack">${techHTML}</div>
-        <div class="project-links">${linksHTML}</div>
+        <h3 class="project-title wow animate__fadeIn" data-wow-delay="0.1s">${project.title}</h3>
+        <p class="project-description wow animate__fadeIn" data-wow-delay="0.2s">${project.description}</p>
+        <div class="tech-stack wow animate__fadeIn" data-wow-delay="0.3s">${techHTML}</div>
+        <div class="project-links wow animate__fadeInUp" data-wow-delay="0.4s">${linksHTML}</div>
       </div>
     `;
 

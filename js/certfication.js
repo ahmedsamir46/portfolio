@@ -127,16 +127,13 @@ document.addEventListener('DOMContentLoaded', function () {
             }
         }
 
-        // Trigger GSAP animations
-        if (window.animateDynamicContent) {
-            window.animateDynamicContent('.cert-card');
-        }
+    
     }
 
     // Create individual certification card
     function createCertCard(cert, categoryName, index) {
         const card = document.createElement('div');
-        card.className = 'cert-card';
+        card.className = 'cert-card wow animate__fadeInUp';
         card.style.animationDelay = `${index * 0.1}s`;
 
         card.innerHTML = `

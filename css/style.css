@@ -13,7 +13,7 @@
   --primary-accent: #6366f1;
   --secondary-accent: #0ea5e9;
   --text-color: #1e293b;
-  --text-muted: #64748b;
+  --text-muted: #475569;
   --heading-bg: #6366f1;
   --heading-hover: #4f46e5;
   --nav-bg: rgba(255, 255, 255, 0.8);
@@ -28,7 +28,7 @@
   --primary-accent: #8b5cf6;
   --secondary-accent: #0ea5e9;
   --text-color: #f8fafc;
-  --text-muted: #94a3b8;
+  --text-muted: #cbd5e1;
   --heading-bg: #8b5cf6;
   --heading-hover: #7c3aed;
   --nav-bg: rgba(15, 23, 42, 0.8);
@@ -54,13 +54,15 @@ body {
   min-height: 100vh;
   color: var(--text-color);
   transition: background-color var(--main-transition), color var(--main-transition);
+  line-height: 1.6;
+  letter-spacing: 0.3px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 
 
-.container>div:not(:last-child) {
-  margin-bottom: 100px;
-}
+
 
 .main-heading {
   display: block;

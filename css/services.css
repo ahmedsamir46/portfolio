@@ -143,6 +143,11 @@
   font-size: 0.9rem;
   margin: 0;
 }
+.info-card a {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin: 0;
+}
 
 .social-links-circle {
   display: flex;
@@ -263,8 +268,8 @@
 
 .premium-btn:hover {
   background-color: var(--heading-hover);
-  transform: translateY(-3px);
-  box-shadow: 0 10px 20px rgba(99, 102, 241, 0.3);
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 15px 25px rgba(99, 102, 241, 0.4);
 }
 
 /* end contact us */
@@ -328,20 +333,30 @@ footer {
 }
 
 .social-footer {
-  display: flex;
-  gap: 1.25rem;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(40px, max-content));
+  gap: 1.1rem;
+  align-items: center;
 }
 
 .social-footer a {
   color: var(--text-muted);
   font-size: 1.25rem;
   transition: var(--main-transition);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
 }
 
 .social-footer a:hover {
-  color: var(--primary-accent);
-  transform: scale(1.2);
+  color: #fff;
+  background-color: var(--primary-accent);
+  border-radius: 50%;
+  transform: translateY(-5px) scale(1.2);
+  box-shadow: 0 5px 15px rgba(99, 102, 241, 0.4);
+  padding: 5px;
 }
 
 .footer-bottom {

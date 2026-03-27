@@ -52,19 +52,20 @@ setupThemeToggle();
 // Global Animation Function for dynamic content
 // Global Animation Function for dynamic content
 window.animateDynamicContent = function (selector) {
-  // Use a small timeout to ensure DOM is ready
   setTimeout(() => {
-    const elements = document.querySelectorAll(selector);
+    const elements = document.querySelectorAll(selector + ':not(.wow)');
     elements.forEach((el, index) => {
-      el.style.opacity = '0';
-      el.style.transform = 'translateY(20px)';
-      el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
-
-      setTimeout(() => {
-        el.style.opacity = '1';
-        el.style.transform = 'translateY(0)';
-      }, index * 100);
+      el.classList.add('wow', 'animate__zoomIn');
+      el.setAttribute('data-wow-delay', `${(index % 4) * 0.1}s`);
+      
+      // Clear previous inline styles if they existed to let wow take over
+      el.style.opacity = '';
+      el.style.transform = '';
+      el.style.transition = '';
     });
+    if (window.wow) {
+      window.wow.sync();
+    }
   }, 100);
 };
 
