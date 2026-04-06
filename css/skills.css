@@ -35,10 +35,14 @@
   gap: 20px;
 }
 
-.skill-header img {
+.skill-header img, .skill-fa-icon {
   width: 50px;
   height: 50px;
   object-fit: contain;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary-accent);
 }
 
 .skill-header h3 {

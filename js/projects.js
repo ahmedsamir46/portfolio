@@ -7,22 +7,18 @@ document.addEventListener('DOMContentLoaded', async function () {
 
     // Initialize gallery
     const gallery = document.getElementById('projects-gallery');
+    
+    // Hide tabs container if it exists
     const tabsContainer = document.querySelector('.project-tabs');
+    if (tabsContainer) {
+      tabsContainer.style.display = 'none';
+    }
 
     // Apply styles from JSON
     applyCustomStyles(data.styles);
 
-    // Define default category
-    const defaultCategory = 'ai';
-
-    // Generate tabs
-    generateTabs(data.categories, tabsContainer, defaultCategory);
-
-    // Render projects
-    renderProjects(data.projects, gallery, defaultCategory);
-
-    // Set up tab switching
-    setupTabNavigation(data.projects, gallery);
+    // Render all projects
+    renderProjects(data.projects, gallery);
 
   } catch (error) {
     console.error('Error:', error);
@@ -39,47 +35,20 @@ function applyCustomStyles(styles) {
   root.style.setProperty('--addition-color', styles.colors.accent);
 }
 
-function generateTabs(categories, container, defaultCategory = 'all') {
+function renderProjects(projects, container) {
   container.innerHTML = '';
 
-  categories.forEach(category => {
-    const tab = document.createElement('button');
-    tab.className = 'project-tab';
-    tab.dataset.category = category.id;
-    tab.setAttribute('role', 'tab');
-    tab.setAttribute('aria-selected', 'false');
-    tab.innerHTML = `<i class="fas ${category.icon}"></i> ${category.name}`;
-    container.appendChild(tab);
-  });
-
-  // Activate default tab
-  if (categories.length > 0) {
-    const activeTab = container.querySelector(`.project-tab[data-category="${defaultCategory}"]`) || container.querySelector('.project-tab');
-    if (activeTab) {
-      activeTab.classList.add('active');
-      activeTab.setAttribute('aria-selected', 'true');
-    }
-  }
-}
-
-function renderProjects(projects, container, category) {
-  container.innerHTML = '';
-
-  const filteredProjects = category === 'all'
-    ? projects
-    : projects.filter(project => project.category === category);
-
-  if (filteredProjects.length === 0) {
+  if (!projects || projects.length === 0) {
     container.innerHTML = `
         <div class="no-projects">
           <i class="fas fa-folder-open"></i>
-          <p>No projects found in this category</p>
+          <p>No projects found</p>
         </div>
       `;
     return;
   }
 
-  filteredProjects.forEach((project, index) => {
+  projects.forEach((project, index) => {
     createProjectCard(project, container, index);
   });
 
@@ -96,30 +65,41 @@ function renderProjects(projects, container, category) {
 function createProjectCard(project, container, index) {
   const card = document.createElement('div');
   card.className = 'project-card wow animate__fadeInUp';
-  card.dataset.category = project.category;
   card.style.animationDelay = `${index * 0.1}s`;
 
   // Generate links HTML
-  const linksHTML = project.links.map(link => {
-    const iconClass = link.icon ||
-      (link.type === 'github' ? 'fab fa-github' : 'fas fa-external-link-alt');
-    return `
-        <a href="${link.url}" class="project-link ${link.type}-link" target="_blank" rel="noopener noreferrer">
-          <i class="${iconClass}"></i> ${link.type === 'github' ? 'Code' : 'Demo'}
-        </a>
-      `;
-  }).join('');
+  let linksHTML = '';
+  if (project.repo) {
+    linksHTML += `
+      <a href="${project.repo}" class="project-link repo-link" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-github"></i> Code
+      </a>
+    `;
+  }
+  if (project.demo) {
+    linksHTML += `
+      <a href="${project.demo}" class="project-link demo-link" target="_blank" rel="noopener noreferrer">
+        <i class="fas fa-external-link-alt"></i> Demo
+      </a>
+    `;
+  }
 
   // Generate tech badges HTML
-  const techHTML = project.tech.map(tech =>
+  const techHTML = (project.tech_stack || []).map(tech =>
     `<span class="tech-badge">${tech}</span>`
-  ).join(', ');
+  ).join('');
+
+  // Generate tags HTML
+  const tagsHTML = (project.tags || []).map(tag =>
+    `<span class="project-tag">${tag}</span>`
+  ).join(' ');
 
   card.innerHTML = `
       <div class="project-img-container">
         <img class="project-img" src="${project.image}" alt="${project.title}" loading="lazy">
       </div>
       <div class="project-content">
+        <div class="project-tags">${tagsHTML}</div>
         <h3 class="project-title wow animate__fadeIn" data-wow-delay="0.1s">${project.title}</h3>
         <p class="project-description wow animate__fadeIn" data-wow-delay="0.2s">${project.description}</p>
         <div class="tech-stack wow animate__fadeIn" data-wow-delay="0.3s">${techHTML}</div>
@@ -130,30 +110,12 @@ function createProjectCard(project, container, index) {
   container.appendChild(card);
 }
 
-function setupTabNavigation(projects, gallery) {
-  const tabs = document.querySelectorAll('.project-tab');
-
-  tabs.forEach(tab => {
-    tab.addEventListener('click', function () {
-      // Update active tab
-      tabs.forEach(t => {
-        t.classList.remove('active');
-        t.setAttribute('aria-selected', 'false');
-      });
-      this.classList.add('active');
-      this.setAttribute('aria-selected', 'true');
-
-      // Render projects for selected category
-      renderProjects(projects, gallery, this.dataset.category);
-    });
-  });
-}
-
 function showError(container) {
+  if (!container) return;
   container.innerHTML = `
       <div class="no-projects error">
         <i class="fas fa-exclamation-triangle"></i>
         <p>Failed to load projects. Please try again later.</p>
       </div>
     `;
-}
+}

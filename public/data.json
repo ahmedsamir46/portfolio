@@ -131,10 +131,10 @@
           "alt": "Cyber For All Certification"
         },
         {
-          "name": "Cyber OBS",
+          "name": "Cyber Ops",
           "url": "",
           "img": "imgs/certfications/cyber security/cyber obs.png",
-          "alt": "Cyber OBS Certification"
+          "alt": "Cyber Ops Certification"
         },
         {
           "name": "Ethical Hacking",
@@ -319,346 +319,343 @@
       ]
     }
   ],
-  "projects": [
+  "skills": [
+    { "name": "Python", "icon": "imgs/skils/python.png" },
+    { "name": "JavaScript", "icon": "imgs/skils/js.png" },
+    { "name": "React JS", "icon": "imgs/skils/react.png" },
+    { "name": "Django", "icon": "imgs/skils/django.png" },
+    { "name": "Flask", "icon": "imgs/skils/flask.png" },
+    { "name": "HTML", "icon": "imgs/skils/html.png" },
+    { "name": "CSS", "icon": "imgs/skils/css.png" },
+    { "name": "Bootstrap", "icon": "imgs/skils/bootstrap.png" },
+    { "name": "jQuery", "icon": "imgs/skils/jquery.png" },
+    { "name": "Machine Learning", "icon": "imgs/skils/machine learning.png" },
+    { "name": "Deep Learning", "icon": "imgs/skils/deep learning.png" },
+    { "name": "NLP", "icon": "imgs/skils/nlp.png" },
+    { "name": "Data Analysis", "icon": "imgs/skils/data analysis.png" },
+    { "name": "Mathematics", "icon": "imgs/skils/mathematics.png" },
+    { "name": "Data Structures & Algorithms", "icon": "imgs/skils/data structure.png" },
+    { "name": "Git & Command Line", "icon": "imgs/skils/git.png" },
+    { "name": "Networks", "icon": "imgs/skils/networks.png" },
+    { "name": "Cyber Security", "icon": "imgs/skils/cyber security.png" },
+    { "name": "UX Design", "icon": "imgs/skils/ux.png" },
+    { "name": "Algorithms", "icon": "imgs/skils/algorithms.png" },
+    { "name": "C# & .NET Core", "icon": "fa-code-branch" },
+    { "name": "PostgreSQL & SQL Server", "icon": "fa-database" },
+    { "name": "Tailwind CSS", "icon": "fa-wind" },
+    { "name": "Linux & Bash", "icon": "fa-terminal" },
+    { "name": "PyTorch & TensorFlow", "icon": "fa-brain" },
+    { "name": "Redis & Celery", "icon": "fa-bolt" },
+    { "name": "REST APIs", "icon": "fa-plug" }
+  ],
+  "experience": [
     {
-      "title": "Tytopya",
-      "description": "Text summarization project and chatbot development includes login, database management (ORM), error handling, and admin page.",
-      "category": "fullstack",
-      "image": "imgs/projects/full/tytopya.png",
-      "tech": [
+      "role": "Dotnet Developer",
+      "company": "EraaSoft",
+      "duration": "Nov 2025 - Present",
+      "location": "Cairo, Egypt (Remote)",
+      "description": "Key responsibilities and projects related to software development.",
+      "skills": ["C#", "OOP", "SQL Server", ".NET Core", "Entity Framework"]
+    },
+    {
+      "role": "Software Programming Instructor",
+      "company": "Digital Egypt Cubs Initiative (DECI)",
+      "duration": "Dec 2024 - Sep 2025",
+      "location": "Cairo, Egypt (On-site)",
+      "description": "Delivered engaging lessons in digital literacy and technology to teens. Designed interactive projects and mentored students.",
+      "skills": ["Presentation", "Communication", "Mentorship"]
+    },
+    {
+      "role": "Web Designer Trainee",
+      "company": "National Telecommunication Institute (NTI)",
+      "duration": "Jun 2025 - Aug 2025",
+      "location": "Cairo, Egypt (On-site)",
+      "description": "Worked on web design projects using HTML, CSS, and JavaScript.",
+      "skills": ["HTML5", "CSS3", "JavaScript", "UI/UX"]
+    },
+    {
+      "role": "Back-End Development Trainee",
+      "company": "ITI",
+      "duration": "Sep 2024 - Oct 2024",
+      "location": "Cairo, Egypt (Remote)",
+      "description": "Developed web applications with Python (Django, Flask) and front-end technologies.",
+      "skills": ["Python", "Django", "Flask", "REST APIs", "SQL"]
+    },
+    {
+      "role": "Front-End Development Trainee",
+      "company": "ITI",
+      "duration": "Aug 2024 - Sep 2024",
+      "location": "Cairo, Egypt (Remote)",
+      "description": "Enhanced front-end skills with React and JavaScript (ES6).",
+      "skills": ["HTML5", "React", "JavaScript (ES6)", "CSS3", "Bootstrap"]
+    },
+    {
+      "role": "Cisco Cyber Security Trainee",
+      "company": "Digital Egypt Pioneers Initiative (DEPI)",
+      "duration": "May 2024 - Oct 2024",
+      "location": "Cairo, Egypt (Hybrid)",
+      "description": "Trained in cybersecurity and business English skills.",
+      "skills": ["Cisco Networking", "Linux", "Network Security", "Ethical Hacking"]
+    },
+    {
+      "role": "Cyber Security Trainee",
+      "company": "Huawei",
+      "duration": "Aug 2024 - Sep 2024",
+      "location": "Cairo, Egypt (Hybrid)",
+      "description": "Trained in network security protocols and risk assessment.",
+      "skills": ["IPS", "eNSP", "Firewalls", "Risk Assessment"]
+    },
+    {
+      "role": "Artificial Intelligence Intern",
+      "company": "ALX Africa",
+      "duration": "Jun 2024 - Aug 2024",
+      "location": "Cairo, Egypt (Remote)",
+      "description": "Developed key AI skills and enhanced leadership and communication abilities.",
+      "skills": ["AI", "Prompt Engineering", "Machine Learning", "Leadership"]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "institution": "Cairo University",
+      "duration": "Graduation Year: 2025",
+      "icon": "fa-university"
+    },
+    {
+      "degree": "Master of Science - MS",
+      "institution": "Mathematics and Computer Science",
+      "duration": "Sep 2025 - Present",
+      "icon": "fa-user-graduate"
+    }
+  ],
+  "projects":[
+    {
+      "title": "House Pricing Prediction",
+      "image": "imgs/projects/house pricing.png",
+      "repo": "https://github.com/ahmedsamir46/House-Pricing-Prediction",
+      "demo": "",
+      "tech_stack": ["Python", "Scikit-Learn", "Pandas", "Matplotlib", "NumPy"],
+      "tags": ["#machinelearning", "#regression", "#python", "#dataanalysis"],
+      "description": "A machine learning project aimed at predicting house prices based on various structural and locational features. Using advanced regression algorithms (Linear, Ridge, Lasso), I developed a high-accuracy predictive model that analyzes historical market data, performs feature engineering, and provides actionable insights for real estate valuation."
+    },
+    {
+      "title": "Image Captioning System (BLIP-Powered)",
+      "image": "imgs/projects/image caption.png",
+      "repo": "https://github.com/ahmedsamir46/Image-Caption-System",
+      "demo": "",
+      "tech_stack": [
+        "Django 5.x",
+        "React 19.x",
+        "Salesforce BLIP",
+        "Celery",
+        "Redis",
+        "PyTorch",
+        "Transformers",
+        "Bootstrap 5.3"
+      ],
+      "tags": ["#AI", "#imagecaptioning", "#django", "#react", "#transformers"],
+      "description": "An advanced AI-powered platform that generates contextual, human-like captions for images using Salesforce's BLIP Transformer models. This project transitions from a legacy EfficientNet+BiLSTM architecture to a high-accuracy Transformer-based pipeline. It includes a scalable architecture utilizing Celery and Redis for asynchronous inference and provides a seamless API integration for developers."
+    },
+    {
+      "title": "Task Manager",
+      "image": "imgs/projects/task manager.png",
+      "repo": "https://github.com/ahmedsamir46/Task-Manager",
+      "demo": "https://ahmedsamir46.github.io/Task-Manager/",
+      "tech_stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Bootstrap 5.3",
+        "Font Awesome 7",
+        "SweetAlert2"
+      ],
+      "tags": ["#frontend", "#taskmanagement", "#javascript", "#css", "#html"],
+      "description": "A simple, responsive task management web app that allows users to create, search, filter, complete, edit, delete, import, and export tasks. Built with HTML, CSS, and vanilla JavaScript on top of Bootstrap, Font Awesome, and SweetAlert2."
+    },
+    {
+      "title": "Data Analyzer",
+      "image": "imgs/projects/data analyzer.png",
+      "repo": "https://github.com/ahmedsamir46/Data-Analyzer",
+      "demo": "",
+      "tech_stack": [
+        "Python 3.7+",
+        "Apache Spark",
         "Flask",
-        "Bootstrap",
-        "TensorFlow",
-        "SQLAlchemy",
-        "T5"
+        "pyspark",
+        "Jinja2"
       ],
-      "links": [
-        {
-          "type": "github",
-          "url": "https://github.com/ahmedsamir45/tytopya"
-        }
-      ]
-    },
- 
-    {
-      "title": "House Price Prediction",
-      "description": "Predict house prices using pandas, numpy and RandomForestRegressor.",
-      "category": "ai",
-      "image": "imgs/projects/ai/house pricing.png",
-      "tech": [
-        "Python",
-        "Pandas",
-        "Scikit-learn"
-      ],
-      "links": [
-        {
-          "type": "github",
-          "url": "https://www.kaggle.com/code/ahmedsamir6788/notebook782879d008"
-        }
-      ]
+      "tags": ["#ai", "#dataanalysis", "#python", "#flask", "#spark"],
+      "description": "A web-based dashboard for analyzing CSV data files. It uses Apache Spark for data processing and Flask for the web application. The app provides insights like column names, types, statistical summary, and a preview of the dataset's top rows."
     },
     {
-      "title": "NLP Projects",
-      "description": " explore core concepts and practical implementations in natural language processing. Each folder covers a specific topic with code and, where applicable, sample data or results.",
-      "category": "ai",
-      "image": "imgs/projects/ai/nlp projects.png",
-      "tech": [
-        "transformers",
-        "T5",
-        "nltk",
-        "spacy"
+      "title": "Fashion E-commerce",
+      "image": "imgs/projects/fationecommerce.png",
+      "repo": "https://github.com/ahmedsamir46/Fashion-Ecommerce",
+      "demo":  "",
+      "tech_stack": [
+        "Django",
+        "Django REST Framework",
+        "React 19",
+        "Vite",
+        "Stripe",
+        "Tailwind CSS"
       ],
-      "links": [
-        {
-          "type": "github",
-          "url": "https://github.com/ahmedsamir45/NLP-Project/"
-        }
-      ]
-    },
-    {
-      "title": "Big Mac Index",
-      "description": " A web-based visualization tool for The Economist's Big Mac Index, showing global price comparisons and purchasing power parity.",
-      "category": "ai",
-      "image": "imgs/projects/ai/big mac.png",
-      "tech": [
-        "Flask",
-        "Pandas",
-        "matplotlib",
-        "sympy",
-        "ajax",
-        "Canvas"
-      ],
-      "links": [
-        {
-          "type": "github",
-          "url": "https://github.com/ahmedsamir45/big_mac_index"
-        }
-
-      ]
+      "tags": ["#frontend", "#backend", "#ecommerce", "#react", "#django", "#stripe"],
+      "description": "A full-stack fashion marketplace built with Django REST Framework and React. Features include OTP-based authentication, Stripe checkout, seller onboarding, and community feed integration. It also supports responsive UI with light/dark theme."
     },
     {
       "title": "ODE Solver",
-      "description": " A web application for solving Ordinary Differential Equations (ODEs) using numerical methods, built with Python and Flask.",
-      "category": "ai",
-      "image": "imgs/projects/ai/ode solver.png",
-      "tech": [
+      "image": "imgs/projects/ode solver.png",
+      "repo": "https://github.com/ahmedsamir46/ODE-Solver",
+      "demo":  "",
+      "tech_stack": [
+        "Python 3.8+",
         "Flask",
-        "Pandas",
-        "matplotlib",
-        "sympy",
-        "Regex"
+        "NumPy",
+        "SciPy"
       ],
-      "links": [
-        {
-          "type": "github",
-          "url": "https://github.com/ahmedsamir45/ode-solver"
-        },
-        {
-          "type": "demo",
-          "url": "https://fat-tracey-ahmedsamir6788-2c22bae7.koyeb.app/",
-          "icon": "fa-solid fa-arrow-up-right-from-square"
-        }
-      ]
+      "tags": ["#python", "#flask", "#math", "#numericalmethods", "#education"],
+      "description": "A premium, modern web application for solving Ordinary Differential Equations (ODEs) using advanced numerical methods. Built with Python, Flask, and a high-performance numerical engine, the app provides both theoretical foundations and practical implementations for boundary value problems (BVPs)."
     },
     {
-      "title": "Order Management System",
-      "description": "A Flask-based e-commerce application with product browsing, admin interface, and order management.",
-      "category": "backend",
-      "image": "imgs/projects/full/order system.png",
-      "tech": [
+      "title": "Big Mac Index Visualization & API",
+      "image": "imgs/projects/big mac.png.png",
+      "repo": "https://github.com/ahmedsamir46/big-mac-data",
+      "demo":  "",
+      "tech_stack": [
         "Flask",
-        "SQLAlchemy",
-        "Bootstrap",
-        "HTML",
-        "CSS"
+        "Chart.js",
+        "Leaflet.js"
       ],
-      "links": [
-        {
-          "type": "github",
-          "url": "https://github.com/ahmedsamir45/order-system"
-        },
-        {
-          "type": "demo",
-          "url": "https://youtu.be/EufpZDcrhhc",
-          "icon": "fa-solid fa-video"
-        }
-      ]
+      "tags": ["#dataanalysis", "#visualization", "#api", "#flask", "#javascript"],
+      "description": "A modern web application built with Flask and Chart.js to visualize the globally recognized Big Mac Index. It provides an interactive map, historical charts, and a documented API to explore Purchasing Power Parity (PPP) data from 2000 to 2026."
     },
     {
-      "title": " BIg Skills",
-      "description": "Web app for skill management and job applications.",
-      "category": "fullstack",
-      "image": "imgs/projects/full/bigskils.png",
-      "tech": [
+      "title": "Cinema Hub Management System",
+      "image": "imgs/projects/cinemaHub.png",
+      "repo": "https://github.com/ahmedsamir46/Cinema-Hub-Management-System",
+      "demo": "",
+      "tech_stack": [
+        "ASP.NET Core MVC 10.0",
+        "SQL Server",
+        "Entity Framework Core 10.0",
+        "Bootstrap 5"
+      ],
+      "tags": ["#aspnet", "#mvc", "#cinema", "#management", "#csharp"],
+      "description": "Cinema Hub is a modern, responsive Cinema Management System built with ASP.NET Core MVC 10.0. It provides a comprehensive dashboard for managing movies, categories, actors, and cinema locations with a focus on visual aesthetics and user experience."
+    },
+    {
+      "title": "Skills App Pro",
+      "image": "imgs/projects/bigskils.png",
+      "repo": "https://github.com/ahmedsamir46/Big-Skills",
+      "demo":  "",
+      "tech_stack": [
         "Flask",
-        "SQLAlchemy",
-        "HTML",
-        "CSS",
-        "Bootstrap"
+        "PostgreSQL"
       ],
-      "links": [
-        {
-          "type": "github",
-          "url": "https://github.com/ahmedsamir45/Skill_app_flask"
-        }
-      ]
+      "tags": ["#flask", "#joblisting", "#profilemanagement", "#python", "#postgresql"],
+      "description": "A comprehensive skills tracking and job posting application built with Flask. It allows users to create profiles, manage skills, browse jobs, and connect with other professionals. The app supports job application directly through the platform and features an admin dashboard."
     },
     {
-      "title": "Social Media App",
-      "description": "A social media application using Django REST framework and JWT for authentication.",
-      "category": "fullstack",
-      "image": "imgs/projects/full/ur social media app.png",
-      "tech": [
-        "Django",
-        "Django REST Framework",
-        "CSS"
+      "title": "UR Social",
+      "image": "imgs/projects/social media app.png",
+      "repo": "https://github.com/ahmedsamir46/UR-Social",
+      "demo":  "",
+      "tech_stack": [
+        "Django 5.x",
+        "Python 3.11+",
+        "PostgreSQL",
+        "Redis (optional)",
+        "Django Channels"
       ],
-      "links": [
-        {
-          "type": "github",
-          "url": "https://github.com/ahmedsamir45/social_media_app"
-        }
-      ]
+      "tags": ["#django", "#socialnetwork", "#real-time", "#chat", "#websockets"],
+      "description": "A full-stack social web application built with Django, featuring a personalized feed, posts with images, threaded comments, real-time 1:1 chat, Google OAuth via django-allauth, and more. The app uses Django Channels for real-time messaging and WebSockets."
     },
     {
-      "title": "E-Commerce Chart",
-      "description": "E-commerce chart using vanilla JavaScript and local storage.",
-      "category": "frontend",
-      "image": "imgs/projects/frontend/ecommerce chart.png",
-      "tech": [
-        "JavaScript",
-        "HTML",
-        "CSS"
-      ],
-      "links": [
-        {
-          "type": "github",
-          "url": "https://github.com/ahmedsamir45/e-commerce"
-        },
-        {
-          "type": "demo",
-          "url": "https://ahmedsamir45.github.io/e-commerce/",
-          "icon": "fa-solid fa-arrow-up-right-from-square"
-        }
-      ]
-    },
-    {
-      "title": "UR Store",
-      "description": "Final front-end project with React in ITI.",
-      "category": "frontend",
-      "image": "imgs/projects/frontend/ur store.png",
-      "tech": [
-        "React",
-        "Bootstrap",
-        "CSS"
-      ],
-      "links": [
-        {
-          "type": "github",
-          "url": "https://github.com/ahmedsamir45/UR_Store"
-        },
-        {
-          "type": "demo",
-          "url": "https://ahmedsamir45.github.io/UR_Store",
-          "icon": "fa-solid fa-arrow-up-right-from-square"
-        }
-      ]
-    },
-    {
-      "title": "Notes App",
-      "description": "A simple web app to login, register, logout, and manage notes.",
-      "category": "backend",
-      "image": "imgs/projects/backend/Misr International Clinic Database.png",
-      "tech": [
+      "title": "Tytopia AI",
+      "image": "imgs/projects/tytopya.png",
+      "repo": "https://github.com/ahmedsamir46/Tytopya",
+      "demo":  "",
+      "tech_stack": [
+        "Python 3.11+",
         "Flask",
-        "SQLAlchemy",
-        "Login Manager"
+        "Redis",
+        "Celery",
+        "Mistral-7B",
+        "T5-large",
+        "SpaCy",
+        "TensorFlow"
       ],
-      "links": [
-        {
-          "type": "github",
-          "url": "https://github.com/ahmedsamir45/Notes_flask"
-        }
-      ]
+      "tags": ["#ai", "#flask", "#chatbot", "#documentchat", "#summarization"],
+      "description": "A modern, full-stack AI-powered web application that features document chat (RAG), text summarization, and an intelligent chatbot. It runs locally with open-source models like Mistral-7B and T5-large for advanced text processing and Q&A."
     },
     {
-      "title": "Video API",
-      "description": "This RESTful API allows users to create, retrieve, update, and delete video entries.",
-      "category": "backend",
-      "image": "imgs/projects/backend/video api.png",
-      "tech": [
-        "Flask",
-        "SQLAlchemy",
-        "flask_restful"
-      ],
-      "links": [
-        {
-          "type": "github",
-          "url": "https://github.com/ahmedsamir45/Video-API"
-        }
-      ]
+  "title": "Samir Store",
+  "image": "imgs/projects/samir store template.png",  
+  "repo": "https://github.com/ahmedsamir46/Samir-Store",
+  "demo": "https://ahmedsamir46.github.io/Samir-Store/",
+  "tech_stack": [
+    "HTML5",
+    "CSS3",
+    "JavaScript (ES6)",
+    "Bootstrap 5.3",
+    "Font Awesome 7.x",
+    "Animate.css 4.x",
+    "SweetAlert2"
+  ],
+  "tags": ["#ecommerce", "#frontend", "#html", "#css", "#javascript", "#bootstrap", "#vanillajs"],
+  "description": "A simple, modular e-commerce frontend built with HTML, CSS, and vanilla JavaScript. This project lists products from a public API, supports filtering, search, and includes a cart UI with localStorage persistence. It features basic login/register/contact forms with validation and integrates various UI animations."
+}
+
+  ]
+  
+  ,
+  "services": [
+    {
+      "title": "Full-Stack Web Development",
+      "description": "Build full-stack web applications using Flask or Django, including both front-end and back-end development.",
+      "price": "Starting at $100",
+      "whatsapp": "https://wa.me/201062303374?text=Hi, I would like to request the Full-Stack Web Development service."
     },
     {
-      "title": "Blog Post API",
-      "description": "This RESTful API allows users to create, retrieve, update, and delete video entries.",
-      "category": "backend",
-      "image": "imgs/projects/backend/blog posts api.png",
-      "tech": [
-        "Django",
-        "Django REST Framework"
-      ],
-      "links": [
-        {
-          "type": "github",
-          "url": "https://github.com/ahmedsamir45/Blog-Post-API"
-        }
-      ]
+      "title": "Landing Page Creation",
+      "description": "Create professional and high-converting landing pages for businesses, products, or services using HTML, CSS, JavaScript, and Bootstrap.",
+      "price": "Starting at $30",
+      "whatsapp": "https://wa.me/201062303374?text=Hi, I would like to request the Landing Page Creation service."
     },
     {
-      "title": "Misr International Clinic Database",
-      "description": "This project sets up a relational SQL database for managing clinic employees and patients, with linked tables and basic queries.",
-      "category": "backend",
-      "image": "imgs/projects/backend/Misr International Clinic Database.png",
-      "tech": [
-        "SQL"
-      ],
-      "links": [
-        {
-          "type": "github",
-          "url": "https://github.com/ahmedsamir45/DATABASE-FOR-MISR-INTERNATIONAL-CLINIC"
-        }
-      ]
+      "title": "Website Maintenance",
+      "description": "Provide ongoing website maintenance, updates, and bug fixing services for existing websites built with HTML, CSS, JavaScript, Flask, or Django.",
+      "price": "Starting at $25/hr",
+      "whatsapp": "https://wa.me/201062303374?text=Hi, I would like to request the Website Maintenance service."
     },
     {
-      "title": "El Badr Marble Database",
-      "description": "This project sets up a relational SQL database for managing clinic employees and patients, with linked tables and basic queries.",
-      "category": "backend",
-      "image": "imgs/projects/backend/el badr marble database.png",
-      "tech": [
-        "SQL"
-      ],
-      "links": [
-        {
-          "type": "github",
-          "url": "https://github.com/ahmedsamir45/El_badr_marble_company_sql"
-        }
-      ]
+      "title": "Network Setup",
+      "description": "Offer basic network setup, configuration, and troubleshooting services for small businesses or home networks.",
+      "price": "Starting at $40",
+      "whatsapp": "https://wa.me/201062303374?text=Hi, I would like to request the Network Setup service."
     },
     {
-      "title": "FreeCodeCamp Responsive design Projects",
-      "description": "collection of html css projects of freecodecamp certification",
-      "category": "frontend",
-      "image": "imgs/projects/frontend/responsive web desgin.png",
-      "tech": [
-        "HTML",
-        "CSS"
-      ],
-      "links": [
-        {
-          "type": "github",
-          "url": "https://github.com/ahmedsamir45/responsive-design-freecodecamp-projects"
-        }
-      ]
+      "title": "Machine Learning Model",
+      "description": "Develop and train machine learning models using algorithms like Naive Bayes, logistic regression, and linear regression with scikit-learn.",
+      "price": "Starting at $80",
+      "whatsapp": "https://wa.me/201062303374?text=Hi, I would like to request the Machine Learning Model service."
     },
     {
-      "title": "Image Editor",
-      "description": "Image filter editor using JavaScript.",
-      "category": "frontend",
-      "image": "imgs/projects/frontend/image editor.png",
-      "tech": [
-        "JavaScript",
-        "HTML",
-        "CSS"
-      ],
-      "links": [
-        {
-          "type": "github",
-          "url": "https://github.com/ahmedsamir45/Image-editor"
-        },
-        {
-          "type": "demo",
-          "url": "https://ahmedsamir45.github.io/Image-editor/",
-          "icon": "fa-solid fa-arrow-up-right-from-square"
-        }
-      ]
-    },
-    {
-      "title": "FreeCodeCamp Machine Learning Projects",
-      "description": "A collection of 5 machine learning projects built as part of the freeCodeCamp assignment.",
-      "category": "ai",
-      "image": "imgs/projects/ai/ML freecodecamp.png",
-      "tech": [
-        "Python",
-        "Machine Learning",
-        "Deep Learning"
-      ],
-      "links": [
-        {
-          "type": "github",
-          "url": "https://github.com/ahmedsamir45/freecodecamp_machinelearning_projects"
-        }
-      ]
+      "title": "Data Cleaning",
+      "description": "Provide data cleaning, preprocessing, and feature engineering services to prepare datasets for machine learning or analysis.",
+      "price": "Starting at $50",
+      "whatsapp": "https://wa.me/201062303374?text=Hi, I would like to request the Data Cleaning service."
     }
+  ],
+  "freelance_accounts": [
+    { "name": "Khamsat", "url": "https://khamsat.com/user/ahmed_samir6788" },
+    { "name": "Kafiil", "url": "https://kafiil.com/u/ahmed_samir64" },
+    { "name": "Elharefa", "url": "https://www.elharefa.com/ar/freelancers/p/ahmedsamir_1" },
+    { "name": "Nafizly", "url": "https://nafezly.com/u/ahmedsamir_1" },
+    { "name": "Upwork", "url": "https://www.upwork.com/freelancers/~01e3d91e7589a7c1b8" },
+    { "name": "Guru", "url": "https://www.guru.com/freelancers/ahmed-samir-35" },
+    { "name": "Freelanceyard", "url": "https://freelanceyard.com/en/freelancers/ahmed-samir-27" }
   ],
   "categories": [
     {
