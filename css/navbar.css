@@ -59,7 +59,7 @@ nav a {
   color: var(--text-color);
   font-weight: 500;
   transition: var(--main-transition);
-  border-radius: 12px;
+  border-radius: 8px;
 }
 
 nav a:hover {
@@ -96,7 +96,7 @@ nav a:hover {
   font-size: 0.7rem;
   font-weight: 600;
   transition: var(--main-transition);
-  padding: 10px 0;
+  padding: 10px 2px;
 }
 
 .mobile-nav-item i {

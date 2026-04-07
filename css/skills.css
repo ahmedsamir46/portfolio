@@ -63,7 +63,7 @@
 /* Responsive Design */
 @media (max-width: 768px) {
   .skills-container {
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      grid-template-columns: 1fr 1fr;
   }
 
   .skill-header {
@@ -74,9 +74,22 @@
 
 }
 
-@media (max-width: 480px) {
+@media (max-width: 600px) {
+  .skills-container {
+    grid-template-columns: 1fr 1fr;
+    padding: 0;
+  }
+  .skill-card{
+    padding: 0;
+  }
+}
+@media (max-width: 350px) {
   .skills-container {
     grid-template-columns: 1fr;
+    padding: 0;
+  }
+  .skill-card{
+    padding: 0;
   }
 }
 

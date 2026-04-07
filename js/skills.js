@@ -20,11 +20,21 @@ function renderSkills(skills, container) {
   skills.forEach((skill, index) => {
     const card = document.createElement('div');
     card.className = 'skill-card wow animate__fadeInUp';
-    card.style.animationDelay = `${index * 0.05}s`;
+    card.style.animationDelay = `${index * 0.025}s`;
     
-    const iconHTML = (skill.icon && skill.icon.startsWith('fa-')) 
-      ? `<i class="fas ${skill.icon} fa-2x skill-fa-icon"></i>`
-      : `<img src="${skill.icon}" alt="${skill.name}" loading="lazy">`;
+    let iconHTML = '';
+    if (skill.icon) {
+      if (skill.icon.includes('.') || skill.icon.startsWith('http')) {
+        // It's an image path
+        iconHTML = `<img src="${skill.icon}" alt="${skill.name}" loading="lazy">`;
+      } else {
+        // It's a Font Awesome icon
+        const iconClass = skill.icon.startsWith('fa-') ? `fas ${skill.icon}` : skill.icon;
+        // Fix for brand icons like python
+        const finalClass = iconClass.includes('fa-python') ? iconClass.replace('fas', 'fab') : iconClass;
+        iconHTML = `<i class="${finalClass} fa-2x skill-fa-icon"></i>`;
+      }
+    }
     
     card.innerHTML = `
       <div class="skill-header">
