@@ -65,7 +65,7 @@ function renderProjects(projects, container) {
 function createProjectCard(project, container, index) {
   const card = document.createElement('div');
   card.className = 'project-card wow animate__fadeInUp';
-  card.style.animationDelay = `${index * 0.1}s`;
+  card.style.animationDelay = `${index * 0.04}s`;
 
   // Generate links HTML
   let linksHTML = '';
@@ -100,10 +100,10 @@ function createProjectCard(project, container, index) {
       </div>
       <div class="project-content">
         <div class="project-tags">${tagsHTML}</div>
-        <h3 class="project-title wow animate__fadeIn" data-wow-delay="0.1s">${project.title}</h3>
-        <p class="project-description wow animate__fadeIn" data-wow-delay="0.2s">${project.description}</p>
-        <div class="tech-stack wow animate__fadeIn" data-wow-delay="0.3s">${techHTML}</div>
-        <div class="project-links wow animate__fadeInUp" data-wow-delay="0.4s">${linksHTML}</div>
+        <h3 class="project-title wow animate__fadeIn" data-wow-delay="0.04s">${project.title}</h3>
+        <p class="project-description wow animate__fadeIn" data-wow-delay="0.08s">${project.description}</p>
+        <div class="tech-stack wow animate__fadeIn" data-wow-delay="0.12s">${techHTML}</div>
+        <div class="project-links wow animate__fadeInUp" data-wow-delay="0.16s">${linksHTML}</div>
       </div>
     `;
 
@@ -118,4 +118,4 @@ function showError(container) {
         <p>Failed to load projects. Please try again later.</p>
       </div>
     `;
-}
+}

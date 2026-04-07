@@ -5,13 +5,13 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // Tab data - we'll generate these dynamically
     const tabData = [
-        { category: 'ai', icon: 'brain', label: 'AI' },
-        { category: 'back', icon: 'server', label: 'Backend' },
-        { category: 'cyber', icon: 'shield-alt', label: 'Security' },
-        { category: 'front', icon: 'code', label: 'Frontend' },
-        { category: 'python', icon: 'python', label: 'Python' },
-        { category: 'all', icon: 'certificate', label: 'All' },
-        { category: 'others', icon: 'certificate', label: 'Others' }
+        { category: 'ai', icon: 'fas fa-brain', label: 'AI' },
+        { category: 'back', icon: 'fas fa-server', label: 'Backend' },
+        { category: 'cyber', icon: 'fas fa-shield-alt', label: 'Security' },
+        { category: 'front', icon: 'fas fa-code', label: 'Frontend' },
+        { category: 'python', icon: 'fab fa-python', label: 'Python' },
+        { category: 'all', icon: 'fas fa-certificate', label: 'All' },
+        { category: 'others', icon: 'fas fa-certificate', label: 'Others' }
     ];
 
     // Function to generate tabs
@@ -26,7 +26,7 @@ document.addEventListener('DOMContentLoaded', function () {
             tabButton.dataset.category = tab.category;
             tabButton.setAttribute('role', 'tab');
             tabButton.setAttribute('aria-selected', 'false');
-            tabButton.innerHTML = `<i class="fas fa-${tab.icon}"></i> ${tab.label}`;
+            tabButton.innerHTML = `<i class="${tab.icon}"></i> ${tab.label}`;
             tabsContainer.appendChild(tabButton);
         });
 
@@ -38,7 +38,7 @@ document.addEventListener('DOMContentLoaded', function () {
             tabButton.dataset.category = allTab.category;
             tabButton.setAttribute('role', 'tab');
             tabButton.setAttribute('aria-selected', 'false');
-            tabButton.innerHTML = `<i class="fas fa-${allTab.icon}"></i> ${allTab.label}`;
+            tabButton.innerHTML = `<i class="${allTab.icon}"></i> ${allTab.label}`;
             tabsContainer.appendChild(tabButton);
         }
     }
@@ -134,7 +134,7 @@ document.addEventListener('DOMContentLoaded', function () {
     function createCertCard(cert, categoryName, index) {
         const card = document.createElement('div');
         card.className = 'cert-card wow animate__fadeInUp';
-        card.style.animationDelay = `${index * 0.1}s`;
+        card.style.animationDelay = `${index * 0.04}s`;
 
         card.innerHTML = `
             <div class="cert-img-container">

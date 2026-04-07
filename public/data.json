@@ -339,14 +339,14 @@
     { "name": "Networks", "icon": "imgs/skils/networks.png" },
     { "name": "Cyber Security", "icon": "imgs/skils/cyber security.png" },
     { "name": "UX Design", "icon": "imgs/skils/ux.png" },
+    { "name": "REST APIs", "icon": "imgs/skils/rest_api.png" },
     { "name": "Algorithms", "icon": "imgs/skils/algorithms.png" },
     { "name": "C# & .NET Core", "icon": "fa-code-branch" },
     { "name": "PostgreSQL & SQL Server", "icon": "fa-database" },
     { "name": "Tailwind CSS", "icon": "fa-wind" },
     { "name": "Linux & Bash", "icon": "fa-terminal" },
     { "name": "PyTorch & TensorFlow", "icon": "fa-brain" },
-    { "name": "Redis & Celery", "icon": "fa-bolt" },
-    { "name": "REST APIs", "icon": "fa-plug" }
+    { "name": "Redis & Celery", "icon": "fa-bolt" }
   ],
   "experience": [
     {
@@ -429,16 +429,7 @@
     }
   ],
   "projects":[
-    {
-      "title": "House Pricing Prediction",
-      "image": "imgs/projects/house pricing.png",
-      "repo": "https://github.com/ahmedsamir46/House-Pricing-Prediction",
-      "demo": "",
-      "tech_stack": ["Python", "Scikit-Learn", "Pandas", "Matplotlib", "NumPy"],
-      "tags": ["#machinelearning", "#regression", "#python", "#dataanalysis"],
-      "description": "A machine learning project aimed at predicting house prices based on various structural and locational features. Using advanced regression algorithms (Linear, Ridge, Lasso), I developed a high-accuracy predictive model that analyzes historical market data, performs feature engineering, and provides actionable insights for real estate valuation."
-    },
-    {
+     {
       "title": "Image Captioning System (BLIP-Powered)",
       "image": "imgs/projects/image caption.png",
       "repo": "https://github.com/ahmedsamir46/Image-Caption-System",
@@ -456,6 +447,35 @@
       "tags": ["#AI", "#imagecaptioning", "#django", "#react", "#transformers"],
       "description": "An advanced AI-powered platform that generates contextual, human-like captions for images using Salesforce's BLIP Transformer models. This project transitions from a legacy EfficientNet+BiLSTM architecture to a high-accuracy Transformer-based pipeline. It includes a scalable architecture utilizing Celery and Redis for asynchronous inference and provides a seamless API integration for developers."
     },
+    {
+      "title": "Tytopia AI",
+      "image": "imgs/projects/tytopya.png",
+      "repo": "https://github.com/ahmedsamir46/Tytopya",
+      "demo":  "",
+      "tech_stack": [
+        "Python 3.11+",
+        "Flask",
+        "Redis",
+        "Celery",
+        "Mistral-7B",
+        "T5-large",
+        "SpaCy",
+        "TensorFlow"
+      ],
+      "tags": ["#ai", "#flask", "#chatbot", "#documentchat", "#summarization"],
+      "description": "A modern, full-stack AI-powered web application that features document chat (RAG), text summarization, and an intelligent chatbot. It runs locally with open-source models like Mistral-7B and T5-large for advanced text processing and Q&A."
+    },
+    {
+      "title": "House Pricing Prediction",
+      "image": "imgs/projects/house pricing.png",
+      "repo": "https://www.kaggle.com/code/ahmedsamir6788/house-pricing",
+      "demo": "",
+      "tech_stack": ["Python", "Scikit-Learn", "Pandas", "Matplotlib", "NumPy"],
+      "tags": ["#machinelearning", "#regression", "#python", "#dataanalysis"],
+      "description": "A machine learning project aimed at predicting house prices based on various structural and locational features. Using advanced regression algorithms (Linear, Ridge, Lasso), I developed a high-accuracy predictive model that analyzes historical market data, performs feature engineering, and provides actionable insights for real estate valuation."
+    },
+        
+   
     {
       "title": "Task Manager",
       "image": "imgs/projects/task manager.png",
@@ -507,7 +527,7 @@
       "title": "ODE Solver",
       "image": "imgs/projects/ode solver.png",
       "repo": "https://github.com/ahmedsamir46/ODE-Solver",
-      "demo":  "",
+      "demo":  "https://odesolver.vercel.app/",
       "tech_stack": [
         "Python 3.8+",
         "Flask",
@@ -521,7 +541,7 @@
       "title": "Big Mac Index Visualization & API",
       "image": "imgs/projects/big mac.png.png",
       "repo": "https://github.com/ahmedsamir46/big-mac-data",
-      "demo":  "",
+      "demo":  "https://big-mac-data-vercel.vercel.app/",
       "tech_stack": [
         "Flask",
         "Chart.js",
@@ -571,24 +591,7 @@
       "tags": ["#django", "#socialnetwork", "#real-time", "#chat", "#websockets"],
       "description": "A full-stack social web application built with Django, featuring a personalized feed, posts with images, threaded comments, real-time 1:1 chat, Google OAuth via django-allauth, and more. The app uses Django Channels for real-time messaging and WebSockets."
     },
-    {
-      "title": "Tytopia AI",
-      "image": "imgs/projects/tytopya.png",
-      "repo": "https://github.com/ahmedsamir46/Tytopya",
-      "demo":  "",
-      "tech_stack": [
-        "Python 3.11+",
-        "Flask",
-        "Redis",
-        "Celery",
-        "Mistral-7B",
-        "T5-large",
-        "SpaCy",
-        "TensorFlow"
-      ],
-      "tags": ["#ai", "#flask", "#chatbot", "#documentchat", "#summarization"],
-      "description": "A modern, full-stack AI-powered web application that features document chat (RAG), text summarization, and an intelligent chatbot. It runs locally with open-source models like Mistral-7B and T5-large for advanced text processing and Q&A."
-    },
+
     {
   "title": "Samir Store",
   "image": "imgs/projects/samir store template.png",  
@@ -612,40 +615,214 @@
   ,
   "services": [
     {
-      "title": "Full-Stack Web Development",
-      "description": "Build full-stack web applications using Flask or Django, including both front-end and back-end development.",
-      "price": "Starting at $100",
-      "whatsapp": "https://wa.me/201062303374?text=Hi, I would like to request the Full-Stack Web Development service."
+      "title": "Full-Stack Web App Development",
+      "category": "Django / Flask / React / .NET",
+      "ideal_for": "Startups, internal tools, booking systems, management dashboards, and custom business platforms.",
+      "description": "Build secure, scalable full-stack applications with modern UI, clean backend architecture, database design, and production-ready APIs.",
+      "features": [
+        "Custom UI and responsive frontend",
+        "Backend architecture with Django, Flask, or ASP.NET Core",
+        "REST API development and database modeling",
+        "Authentication, admin workflows, and deployment support"
+      ],
+      "plans": [
+        {
+          "name": "Starter MVP",
+          "price": "From $150",
+          "details": "Landing workflow, auth, core CRUD, and deployment-ready setup."
+        },
+        {
+          "name": "Business App",
+          "price": "From $300",
+          "details": "Multi-page app with dashboard, API integration, and role-based features."
+        },
+        {
+          "name": "Advanced Platform",
+          "price": "Custom Quote",
+          "details": "Complex systems with real-time features, payments, background jobs, or multi-role flows."
+        }
+      ],
+      "whatsapp": "https://wa.me/201062303374?text=Hi, I would like to build a full-stack web application with you."
     },
     {
-      "title": "Landing Page Creation",
-      "description": "Create professional and high-converting landing pages for businesses, products, or services using HTML, CSS, JavaScript, and Bootstrap.",
-      "price": "Starting at $30",
-      "whatsapp": "https://wa.me/201062303374?text=Hi, I would like to request the Landing Page Creation service."
+      "title": "High-Converting Landing Pages",
+      "category": "Frontend / UI / Personal Branding",
+      "ideal_for": "Personal brands, freelancers, local businesses, SaaS launches, and product showcases.",
+      "description": "Design and develop polished landing pages that communicate value clearly, load fast, and convert visitors into leads or clients.",
+      "features": [
+        "Custom layout tailored to your niche",
+        "Mobile-first responsive design",
+        "Lead capture sections and call-to-action optimization",
+        "SEO-ready structure and fast-loading assets"
+      ],
+      "plans": [
+        {
+          "name": "Single Page",
+          "price": "From $40",
+          "details": "One focused landing page with responsive sections and contact CTA."
+        },
+        {
+          "name": "Brand Boost",
+          "price": "From $75",
+          "details": "Premium visuals, animations, testimonials, and stronger conversion structure."
+        },
+        {
+          "name": "Launch Pack",
+          "price": "From $120",
+          "details": "Landing page plus extra sections, lead form integration, and deployment support."
+        }
+      ],
+      "whatsapp": "https://wa.me/201062303374?text=Hi, I would like a professional landing page for my business or personal brand."
     },
     {
-      "title": "Website Maintenance",
-      "description": "Provide ongoing website maintenance, updates, and bug fixing services for existing websites built with HTML, CSS, JavaScript, Flask, or Django.",
-      "price": "Starting at $25/hr",
-      "whatsapp": "https://wa.me/201062303374?text=Hi, I would like to request the Website Maintenance service."
+      "title": "Website Maintenance & Optimization",
+      "category": "Support / Bug Fixes / Performance",
+      "ideal_for": "Existing websites that need continuous support, cleanup, security hardening, or feature improvements.",
+      "description": "Keep your website stable, fast, and secure with structured maintenance, bug fixing, UI cleanup, and performance improvements.",
+      "features": [
+        "Bug fixing and UI adjustments",
+        "Performance tuning and cleanup",
+        "Content or section updates",
+        "Technical support for HTML, CSS, JavaScript, Django, Flask, and .NET projects"
+      ],
+      "plans": [
+        {
+          "name": "Quick Fix",
+          "price": "From $25",
+          "details": "Small issue resolution, styling fixes, or content updates."
+        },
+        {
+          "name": "Monthly Care",
+          "price": "From $90",
+          "details": "Ongoing support for updates, testing, and incremental improvements."
+        },
+        {
+          "name": "Priority Support",
+          "price": "Custom Quote",
+          "details": "Faster response, recurring audits, and feature enhancement work."
+        }
+      ],
+      "whatsapp": "https://wa.me/201062303374?text=Hi, I need maintenance and optimization for my current website."
     },
     {
-      "title": "Network Setup",
-      "description": "Offer basic network setup, configuration, and troubleshooting services for small businesses or home networks.",
-      "price": "Starting at $40",
-      "whatsapp": "https://wa.me/201062303374?text=Hi, I would like to request the Network Setup service."
+      "title": "Backend APIs & Database Systems",
+      "category": "APIs / SQL / Architecture",
+      "ideal_for": "Teams or founders who already have a frontend and need a reliable backend or database-powered admin system.",
+      "description": "Develop clean backend systems with strong database structure, REST APIs, authentication, and maintainable business logic.",
+      "features": [
+        "RESTful API endpoints and documentation",
+        "PostgreSQL or SQL Server database design",
+        "Authentication and authorization flows",
+        "Admin dashboards and integration-ready backend services"
+      ],
+      "plans": [
+        {
+          "name": "API Core",
+          "price": "From $100",
+          "details": "Essential endpoints, auth, and database schema for a single product flow."
+        },
+        {
+          "name": "Backend Pro",
+          "price": "From $220",
+          "details": "Larger backend with admin features, validation, reporting, and integrations."
+        },
+        {
+          "name": "System Design Plus",
+          "price": "Custom Quote",
+          "details": "Advanced architecture for multi-role apps, async jobs, or scalable business operations."
+        }
+      ],
+      "whatsapp": "https://wa.me/201062303374?text=Hi, I need a backend API and database system for my project."
     },
     {
-      "title": "Machine Learning Model",
-      "description": "Develop and train machine learning models using algorithms like Naive Bayes, logistic regression, and linear regression with scikit-learn.",
-      "price": "Starting at $80",
-      "whatsapp": "https://wa.me/201062303374?text=Hi, I would like to request the Machine Learning Model service."
+      "title": "AI Features & Machine Learning Solutions",
+      "category": "AI / NLP / Computer Vision",
+      "ideal_for": "Businesses or researchers needing practical AI features inside a web app, dashboard, or internal workflow.",
+      "description": "Build useful AI-powered features such as prediction systems, document processing, summarization, chat interfaces, or image-based tools.",
+      "features": [
+        "Model selection and training workflow",
+        "Integration with Flask, Django, or full-stack apps",
+        "Inference API or dashboard delivery",
+        "Support for NLP, data analysis, and computer vision use cases"
+      ],
+      "plans": [
+        {
+          "name": "ML Prototype",
+          "price": "From $120",
+          "details": "A focused model or notebook-based prototype with evaluation results."
+        },
+        {
+          "name": "AI Integration",
+          "price": "From $250",
+          "details": "Production-oriented feature connected to a web app or API."
+        },
+        {
+          "name": "Custom AI Workflow",
+          "price": "Custom Quote",
+          "details": "RAG, async inference, dashboards, background jobs, or multi-model pipelines."
+        }
+      ],
+      "whatsapp": "https://wa.me/201062303374?text=Hi, I want an AI or machine learning solution for my project."
     },
     {
-      "title": "Data Cleaning",
-      "description": "Provide data cleaning, preprocessing, and feature engineering services to prepare datasets for machine learning or analysis.",
-      "price": "Starting at $50",
-      "whatsapp": "https://wa.me/201062303374?text=Hi, I would like to request the Data Cleaning service."
+      "title": "Data Analysis & Smart Dashboards",
+      "category": "Analytics / Reporting / Visualization",
+      "ideal_for": "Teams that want clear reporting, cleaned datasets, KPI dashboards, or exploratory analysis for decision-making.",
+      "description": "Turn raw data into practical insights through cleaning, feature preparation, analytics workflows, and visual dashboards.",
+      "features": [
+        "Data cleaning and preprocessing",
+        "Exploratory analysis and KPI extraction",
+        "Interactive charts or reporting dashboards",
+        "Python-based pipelines using Pandas, Flask, or Spark"
+      ],
+      "plans": [
+        {
+          "name": "Dataset Cleanup",
+          "price": "From $60",
+          "details": "Prepare raw files for analysis or machine learning."
+        },
+        {
+          "name": "Insight Report",
+          "price": "From $110",
+          "details": "Analysis with summary findings, charts, and actionable observations."
+        },
+        {
+          "name": "Dashboard Build",
+          "price": "From $180",
+          "details": "Custom web dashboard to explore KPIs, trends, and filtered data."
+        }
+      ],
+      "whatsapp": "https://wa.me/201062303374?text=Hi, I need data analysis or a dashboard for my dataset or business metrics."
+    },
+    {
+      "title": "Security Review for Web Projects",
+      "category": "Cyber Security / Web Hardening",
+      "ideal_for": "Portfolio sites, business websites, student projects, and small platforms that need safer deployment practices.",
+      "description": "Review web projects for common security issues, risky configurations, weak authentication flows, and deployment gaps before launch.",
+      "features": [
+        "Basic security review of frontend and backend flows",
+        "Auth and session handling checks",
+        "Deployment and configuration review",
+        "Written improvement recommendations"
+      ],
+      "plans": [
+        {
+          "name": "Basic Audit",
+          "price": "From $70",
+          "details": "A focused review with documented issues and practical fixes."
+        },
+        {
+          "name": "Audit + Fixes",
+          "price": "From $140",
+          "details": "Security review plus implementation of the agreed improvements."
+        },
+        {
+          "name": "Launch Hardening",
+          "price": "Custom Quote",
+          "details": "Pre-launch support for securing routes, forms, auth, and deployment settings."
+        }
+      ],
+      "whatsapp": "https://wa.me/201062303374?text=Hi, I would like a security review for my website or web application."
     }
   ],
   "freelance_accounts": [

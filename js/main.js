@@ -56,7 +56,7 @@ window.animateDynamicContent = function (selector) {
     const elements = document.querySelectorAll(selector + ':not(.wow)');
     elements.forEach((el, index) => {
       el.classList.add('wow', 'animate__zoomIn');
-      el.setAttribute('data-wow-delay', `${(index % 4) * 0.1}s`);
+      el.setAttribute('data-wow-delay', `${(index % 4) * 0.05}s`);
       
       // Clear previous inline styles if they existed to let wow take over
       el.style.opacity = '';
@@ -66,7 +66,7 @@ window.animateDynamicContent = function (selector) {
     if (window.wow) {
       window.wow.sync();
     }
-  }, 100);
+  }, 30);
 };
 
 // Initial triggers

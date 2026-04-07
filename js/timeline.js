@@ -29,7 +29,7 @@ function renderTimeline(items, container, type) {
     
     const timelineContainer = document.createElement('div');
     timelineContainer.className = `timeline-container ${sideClass} wow animate__animated animate__fadeInUp`;
-    timelineContainer.dataset.wowDelay = `${index * 0.1}s`;
+    timelineContainer.dataset.wowDelay = `${index * 0.05}s`;
     
     if (type === 'experience') {
       const skillsHTML = (item.skills || []).map(skill => `<span>${skill}</span>`).join('');
